@@ -44,4 +44,5 @@ A day-by-day record of my Computer Networks learning journey.
 | [Day-020](Day-020.md) | 7th December 2026 |
 | [Day-021](Day-021.md) | 8th December 2026 |
 | [Day-022](Day-022.md) | 9th December 2026 |
+| [Day-023](Day-023.md) | 10th December 2026 |
 ---
